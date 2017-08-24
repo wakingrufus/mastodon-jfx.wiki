@@ -8,5 +8,6 @@ Welcome to the mastodon-jfx wiki!
 [Download](https://s3-us-west-2.amazonaws.com/mastodon-jfx-release/latest.zip)
 
 ## Old Releases
+**0.3.0** [Release Notes](https://github.com/wakingrufus/mastodon-jfx/releases/tag/v0.3.0)
 **0.1.1** ([Zip](https://s3-us-west-2.amazonaws.com/mastodon-jfx-release/v0.1.1.zip))
 **0.1.0** ([Zip](https://s3-us-west-2.amazonaws.com/mastodon-jfx-release/v0.1.0.zip))
