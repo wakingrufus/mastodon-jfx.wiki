@@ -2,12 +2,14 @@ Welcome to the mastodon-jfx wiki!
 # Download
 
 ## Latest Release 
-**0.3.1** [Release Notes](https://github.com/wakingrufus/mastodon-jfx/releases/tag/v0.3.1) ([Zip](https://s3-us-west-2.amazonaws.com/mastodon-jfx-release/v0.3.1.zip))([Deb](https://s3-us-west-2.amazonaws.com/mastodon-jfx-release/v0.3.1.deb))
+**0.3.2** [Release Notes](https://github.com/wakingrufus/mastodon-jfx/releases/tag/v0.3.2) ([Zip](https://s3-us-west-2.amazonaws.com/mastodon-jfx-release/v0.3.2.zip))([Deb](https://s3-us-west-2.amazonaws.com/mastodon-jfx-release/v0.3.2.deb))
 
 ## Latest Unstable build
 [Download](https://s3-us-west-2.amazonaws.com/mastodon-jfx-release/latest.zip)
 
 ## Old Releases
+**0.3.1** [Release Notes](https://github.com/wakingrufus/mastodon-jfx/releases/tag/v0.3.1) ([Zip](https://s3-us-west-2.amazonaws.com/mastodon-jfx-release/v0.3.1.zip))([Deb](https://s3-us-west-2.amazonaws.com/mastodon-jfx-release/v0.3.1.deb))
+
 **0.3.0** [Release Notes](https://github.com/wakingrufus/mastodon-jfx/releases/tag/v0.3.0)
 
 **0.1.1** ([Zip](https://s3-us-west-2.amazonaws.com/mastodon-jfx-release/v0.1.1.zip))
